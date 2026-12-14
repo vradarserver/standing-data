@@ -6,26 +6,26 @@ Please note that credit files are updated less frequently than the data files.
 
 | Name                           | Contributions |
 | :--                            | --: |
-| `dirkhh`                       | 433,389 |
+| `dirkhh`                       | 434,221 |
 | `PietD`                        | 175,084 |
-| `vand`                         | 91,483 |
-| `科罗娜`                          | 45,756 |
+| `vand`                         | 92,931 |
+| `科罗娜`                          | 46,204 |
 | `Pascal Ensinck`               | 26,317 |
 | `EDDG`                         | 24,175 |
-| `Lanorge`                      | 22,535 |
-| `sib64`                        | 21,538 |
+| `Lanorge`                      | 22,719 |
+| `sib64`                        | 21,546 |
 | `Slavi`                        | 21,166 |
 | `Phillip Rohmberger`           | 16,559 |
 | `Jon Fear`                     | 13,572 |
 | `bigrossco`                    | 10,853 |
-| `aircraftenthusiast2000`       | 10,114 |
+| `aircraftenthusiast2000`       | 10,342 |
 | `SteveF`                       | 9,822 |
 | `Neboknede`                    | 9,385 |
-| `Markus`                       | 8,987 |
+| `Markus`                       | 8,990 |
 | `huebi77`                      | 7,401 |
 | `Bernie`                       | 7,005 |
 | `McBridden`                    | 6,135 |
-| `EDDT Manu`                    | 5,657 |
+| `EDDT Manu`                    | 6,075 |
 | `AP100`                        | 5,091 |
 | `elljay`                       | 4,631 |
 | `MartinC`                      | 4,467 |
@@ -33,7 +33,7 @@ Please note that credit files are updated less frequently than the data files.
 | `CharlieAlpha`                 | 3,369 |
 | `Serge F4IPO`                  | 3,297 |
 | `Jordy`                        | 3,257 |
-| `Gavin-D`                      | 3,163 |
+| `Gavin-D`                      | 3,190 |
 | `Thomas S.`                    | 3,040 |
 | `Bokworks`                     | 2,870 |
 | `Robert G. Schaffrath`         | 2,688 |
@@ -57,16 +57,16 @@ Please note that credit files are updated less frequently than the data files.
 | `UA4WIY`                       | 1,474 |
 | `whho`                         | 1,442 |
 | `Peter Hutt`                   | 1,434 |
+| `Dauren`                       | 1,425 |
 | `Brian Leyton`                 | 1,422 |
 | `Cody E`                       | 1,388 |
 | `sesom`                        | 1,375 |
 | `Jason`                        | 1,374 |
-| `Dauren`                       | 1,370 |
 | `paradiselost`                 | 1,352 |
-| `Daniel.cornejo.campos`        | 1,329 |
+| `Daniel.cornejo.campos`        | 1,331 |
 | `Andrew`                       | 1,220 |
 | `Mark Taylor`                  | 1,209 |
-| `gabo03`                       | 1,138 |
+| `gabo03`                       | 1,166 |
 | `laurent`                      | 1,136 |
 | `rwinterhoff`                  | 1,130 |
 | `pmaj`                         | 1,128 |
@@ -83,7 +83,7 @@ Please note that credit files are updated less frequently than the data files.
 | `mmcgee`                       | 860 |
 | `jmd64`                        | 805 |
 | `argz`                         | 780 |
-| `SQ5IRZ`                       | 775 |
+| `SQ5IRZ`                       | 776 |
 | `wogman`                       | 765 |
 | `foxhunter`                    | 729 |
 | `delcomp`                      | 715 |
@@ -98,7 +98,7 @@ Please note that credit files are updated less frequently than the data files.
 | `lenovoparts`                  | 617 |
 | `Soe Min Htet`                 | 609 |
 | `Peter Za, PhD`                | 581 |
-| `kirkmayers`                   | 569 |
+| `kirkmayers`                   | 570 |
 | `topoguido`                    | 553 |
 | `Eburg 912`                    | 549 |
 | `mouflonwrangler1`             | 547 |
@@ -187,8 +187,8 @@ Please note that credit files are updated less frequently than the data files.
 | `dc10`                         | 145 |
 | `jose fernandes`               | 145 |
 | `aircraftenthusiast20`         | 143 |
+| `vrsspotter73`                 | 142 |
 | `msunz`                        | 141 |
-| `vrsspotter73`                 | 141 |
 | `YO5CRQ`                       | 138 |
 | `skyhawk`                      | 137 |
 | `cdurand`                      | 136 |
@@ -245,6 +245,7 @@ Please note that credit files are updated less frequently than the data files.
 | `ez_duce`                      | 71 |
 | `Forssi`                       | 71 |
 | `Nightwish`                    | 71 |
+| `Renétje`                      | 71 |
 | `Joel Harris`                  | 69 |
 | `CWesley`                      | 68 |
 | `dboivent`                     | 68 |
@@ -264,8 +265,8 @@ Please note that credit files are updated less frequently than the data files.
 | `Chris Gault`                  | 61 |
 | `EDLM`                         | 61 |
 | `LU4CN`                        | 60 |
+| `doctorx`                      | 57 |
 | `Steve Martin`                 | 57 |
-| `Renétje`                      | 56 |
 | `Samuel Rodriguez`             | 56 |
 | `wogggieee`                    | 54 |
 | `rdmazo`                       | 53 |
@@ -314,7 +315,6 @@ Please note that credit files are updated less frequently than the data files.
 | `Matt.K`                       | 38 |
 | `DHJ`                          | 37 |
 | `redeshazer`                   | 37 |
-| `doctorx`                      | 36 |
 | `ghe_n_ghe`                    | 36 |
 | `Henk Bokhoven`                | 36 |
 | `Jimmy Ng`                     | 36 |
@@ -370,6 +370,7 @@ Please note that credit files are updated less frequently than the data files.
 | `bpmz28`                       | 23 |
 | `Bungalow`                     | 23 |
 | `Daniel Crow`                  | 23 |
+| `Flightseen`                   | 23 |
 | `FrankR`                       | 23 |
 | `OA4BQK`                       | 23 |
 | `rpedersen360`                 | 23 |
@@ -397,7 +398,6 @@ Please note that credit files are updated less frequently than the data files.
 | `T-EGJA1`                      | 19 |
 | `zmsg`                         | 19 |
 | `boofums`                      | 18 |
-| `Flightseen`                   | 18 |
 | `Manuel`                       | 18 |
 | `MerNion`                      | 18 |
 | `n1ghtwish`                    | 18 |
@@ -569,6 +569,7 @@ Please note that credit files are updated less frequently than the data files.
 | `loplo`                        | 7 |
 | `Maredzki`                     | 7 |
 | `Martin Ivanov`                | 7 |
+| `PauloHenrique`                | 7 |
 | `PDXMike`                      | 7 |
 | `poetra`                       | 7 |
 | `qugebert`                     | 7 |
