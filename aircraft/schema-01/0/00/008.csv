@@ -1,5 +1,6 @@
 ﻿ICAO,Registration,ModelICAO,Manufacturer,Model,ManufacturerAndModel,IsPrivateOperator,Operator,AirlineCode,SerialNumber,YearBuilt
 00800A,ZS-ZEN,H25B,Hawker,800,Hawker 800,0,Zenith Air,AZR,258246,1993
+00800F,ZS-FBE,P28A,Piper,Cherokee 180C,Piper Cherokee 180C,1,Private,,28-4228,
 008098,ZU-NST,JAB4,Jabiru,J430,Jabiru J430,1,Private,,1009,
 0080D5,ZS-PUX,M20P,Mooney,Ovation 3,Mooney Ovation 3,1,Private,,29-0477,
 0080DC,ZS-ALO,E135,Embraer,ERJ-140,Embraer ERJ-140,0,Airlink,LNK,145569,2002
@@ -28,6 +29,7 @@
 008339,ZS-ENA,C182,Cessna,182J Skylane,Cessna 182J Skylane,1,Private,,18257420,
 008357,ZS-ALJ,E135,Embraer,ERJ-140,Embraer ERJ-140,0,Airlink,LNK,145579,2002
 008378,ZS-YAX,E190,Embraer,190-100 IGW,Embraer 190-100 IGW,0,Airlink,LNK,,2009
+008396,ZS-MLE,C172,Cessna,172 Skyhawk,Cessna 172 Skyhawk,1,Private,,,
 0083B8,ZS-ASR,PC24,Pilatus,PC-24,Pilatus PC-24,0,Comair Flight Services,GCM,301,
 0083CC,ZS-ALF,E135,Embraer,ERJ-135KL,Embraer ERJ-135KL,0,Airlink,LNK,544,2001
 0083D1,ZS-ZXX,BE20,Beechcraft,B200 Super King Air,Beechcraft B200 Super King Air,1,Private,,BB-1077,1982
@@ -40,14 +42,18 @@
 0085B8,ZS-ZWH,B738,Boeing,737-8LD(WL),Boeing 737-8LD(WL),0,Safair,SFR,40971,2016
 008619,ZS-CHK,B350,Beech,King Air 360ER,Beech King Air 360ER,1,Private,,FL-1335,
 00864E,ZS-CJL,C25A,Cessna,Citation CJ2,Cessna Citation CJ2,1,Private,,525A0230,
+008656,ZS-CJT,PC12,Pilatus,PC-12 NG,Pilatus PC-12 NG,0,LuxAviation Africa,,1422,
 008692,ZS-CMB,CRJ1,Bombardier,CRJ-100ER,Bombardier CRJ-100ER,0,CemAir,KEM,7215,1998
+008693,ZS-IHS,BE35,Beech,Bonanza V35B,Beech Bonanza V35B,1,Private,,D-9165,
 00869A,ZS-CMJ,CRJ2,Bombardier,CRJ-200LR,Bombardier CRJ-200LR,0,CemAir,KEM,7972,2004
-00869B,ZS-CMK,CRJ1,Bombardier,CRJ-100ER,Bombardier CRJ-100ER,0,CemAir,KEM,7273,1998
+00869B,ZS-CMK,CRJ2,Bombardier,CRJ-200ER,Bombardier CRJ-200ER,0,CemAir,KEM,7972,2004
 00869F,ZS-CMO,CRJ9,Canadair,CRJ-900LR,Canadair CRJ-900LR,0,CemAir,KEM,15400,2016
 0086A8,ZS-CMX,CRJ7,Bombardier,CRJ-702ER,Bombardier CRJ-702ER,0,CemAir,KEM,10303,2010
 0086AA,ZS-CMZ,CRJ7,Bombardier,CRJ-702,Bombardier CRJ-702,0,CemAir,KEM,10289,2009
+0086C9,ZS-MJW,PA46,Piper,Malibu Mirage,Piper Malibu Mirage,1,Private,,4636519,
 0086F3,ZS-PHR,P32R,Piper,Saratoga II TC,Piper Saratoga II TC,1,Private,,3257442,
 0086F6,ZS-YBC,E170,Embraer,ERJ-170-100,Embraer ERJ-170-100,0,Airlink,LNK,17000006,2002
+00874E,ZS-CTH,LJ45,Learjet,45XR,Learjet 45XR,1,Private,,45-403,
 00874F,ZS-CTI,BE20,Beechcraft,B200 Super King Air,Beechcraft B200 Super King Air,1,Private,,,
 00885E,ZS-TFY,B733,Boeing,737-3U3,Boeing 737-3U3,0,Africa Charter Airline,FSK,28733,1998
 0088B4,ZS-DHB,DH8D,Bombardier,Dash 8-400,Bombardier Dash 8-400,0,CemAir,KEM,4095,2004
@@ -65,12 +71,17 @@
 008DEA,ZS-FGJ,B738,Boeing,737-8AS,Boeing 737-8AS,0,Safair,SFR,37542,2009
 008DEB,ZS-FGK,B738,Boeing,737-8H4,Boeing 737-8H4,0,Safair,SFR,38874,2012
 008DEE,ZS-FGN,B738,Boeing,737-86N,Boeing 737-86N,0,Safair,SFR,36548,2010
+008DF0,ZS-FGP,B738,Boeing,737-86N,Boeing 737-86N,0,Safair,SFR,60693,2017
+008DF2,ZS-DXY,C182,Cessna,182H Skylane,Cessna 182H Skylane,1,Private,,182-55904,
 008DF3,ZS-FGS,B738,Boeing,737-8GP,Boeing 737-8GP,0,Safair,SFR,39881,2016
 008DF8,ZS-FGX,B738,Boeing,737-8HO,Boeing 737-8HO,0,Safair,SFR,37933,2010
 008DF9,ZS-FGY,B738,Boeing,737-8HO,Boeing 737-8HO,0,Safair,SFR,3459,2010
 008E15,ZS-FIA,C172,Cessna,172S Skyhawk SP,Cessna 172S Skyhawk SP,0,AVIC International Flight Training Academy,,172S11170,
 008E19,ZS-EXS,P28A,Piper,Cherokee 28-180C,Piper Cherokee 28-180C,1,Private,,28-3847,1967
+008E43,ZS-APK,C501,Cessna,Citation I/1SP,Cessna Citation I/1SP,1,Private,,501-0161,
 008E98,ZS-FNB,CL30,Bombardier,BD-100-1A10 Challenger 300,Bombardier BD-100-1A10 Challenger 300,1,Private,,20247,
+008EF9,ZS-KIJ,PA34,Piper,Seneca II,Piper Seneca II,1,Private,,,
 008F08,ZS-FRJ,BE20,Beechcraft,B200 Super King Air,Beechcraft B200 Super King Air,1,Private,,2150,
 008F63,ZS-TAM,C182,Cessna,182T Skylane,Cessna 182T Skylane,1,Private,,18281224,2003
 008FEB,ZS-GAC,A320,Airbus,A320-232,Airbus A320-232,0,LIFT Airline,GBB,2498,2005
+008FEF,ZS-GAG,A320,Airbus,A320-232,Airbus A320-232,0,LIFT Airline,GBB,3986,2009

@@ -7,6 +7,7 @@ AE01CC,62-4131,R135,Boeing,RC-135W,Boeing RC-135W,0,United States Air Force,AIO,
 AE01CE,62-4134,R135,Boeing,RC-135W,Boeing RC-135W,0,United States Air Force,AIO,18474,1962
 AE0237,61-0315,K35R,Boeing,KC-135R,Boeing KC-135R,0,United States Air Force,AIO,18222,1962
 AE0264,60-0355,K35R,Boeing,KC-135R,Boeing KC-135R,0,United States Air Force,AIO,18130,
+AE0269,57-2603,K35R,Boeing,KC-135R,Boeing KC-135R,0,Air Mobility Command,RCH,17739,
 AE0374,57-1508,K35R,Boeing,KC-135R,Boeing KC-135R,0,United States Air Force,AIO,17579,
 AE037C,63-8026,K35R,Boeing,KC-135R Stratotanker,Boeing KC-135R Stratotanker,0,United States Air Force,AIO,18643,
 AE0386,59-1468,K35R,Boeing,KC-135T,Boeing KC-135T,0,United States Air Force,AIO,17956,1960
@@ -26,8 +27,11 @@ AE04FE,58-0100,K35R,Boeing,KC-135R Stratotanker,Boeing KC-135R Stratotanker,0,Ai
 AE059E,61-0266,K35R,Boeing,KC-135R Stratotanker,Boeing KC-135R Stratotanker,0,United States Air Force,AIO,18173,
 AE0659,59-1464,K35R,Boeing,KC-135T,Boeing KC-135T,0,United States Air Force,AIO,17952,
 AE065E,60-0332,K35R,Boeing,KC-135R,Boeing KC-135R,0,United States Air Force,AIO,18107,1961
+AE0677,00-0172,C17,Boeing,C-17A Globemaster III,Boeing C-17A Globemaster III,0,Air Mobility Command,RCH,50076,
 AE07C1,63-8017,K35R,Boeing,KC-135R,Boeing KC-135R,0,Air Mobility Command,RCH,18634,
 AE07DD,93-0603,C17,McDonnell Douglas,C-17A Globemaster III,McDonnell Douglas C-17A Globemaster III,0,Air Mobility Command,RCH,50023,1993
+AE07EF,96-0005,C17,McDonnell Douglas,C-17A Globemaster III,McDonnell Douglas C-17A Globemaster III,0,Air Mobility Command,RCH,50041,
+AE0803,98-0057,C17,McDonnell Douglas,C-17A Globemaster III,McDonnell Douglas C-17A Globemaster III,0,Air Mobility Command,RCH,50061,1999
 AE0811,00-0175,C17,Boeing,C-17A Globemaster III,Boeing C-17A Globemaster III,0,United States Air Force,AIO,50083,
 AE08E6,73-1217,BE20,Beech,C-12C Huron,Beech C-12C Huron,0,United States Air Force,AIO,BD-13,
 AE08EE,83-0497,BE20,Beech,C-12D Huron,Beech C-12D Huron,0,Air Mobility Command,RCH,BP-43,

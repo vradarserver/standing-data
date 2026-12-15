@@ -1,2 +1,6 @@
 ﻿ICAO,Registration,ModelICAO,Manufacturer,Model,ManufacturerAndModel,IsPrivateOperator,Operator,AirlineCode,SerialNumber,YearBuilt
 0A00BE,7T-VNW,DHC6,Viking,DHC-6-400 Twin Otter,Viking DHC-6-400 Twin Otter,1,Private,,939,2016
+0A00C2,7T-VJD,A339,Airbus,A330-941,Airbus A330-941,0,Air Algérie,DAH,2104,2025
+0A00C3,7T-VJE,A339,Airbus,A330-941,Airbus A330-941,0,Air Algérie,DAH,2114,2025
+0A00C4,7T-VJF,A339,Airbus,A330-941,Airbus A330-941,0,Air Algérie,DAH,2118,2026
+0A00C5,7T-VJG,A339,Airbus,A330-941,Airbus A330-941,0,Air Algérie,DAH,2137,2026

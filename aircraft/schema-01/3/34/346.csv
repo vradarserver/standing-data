@@ -1,5 +1,6 @@
 ﻿ICAO,Registration,ModelICAO,Manufacturer,Model,ManufacturerAndModel,IsPrivateOperator,Operator,AirlineCode,SerialNumber,YearBuilt
 346105,EC-NAA,EC25,Airbus Helicopters,H-225 Super Puma Mk2+,Airbus Helicopters H-225 Super Puma Mk2+,0,Salvamento Maritimo,,2910,
+346185,EC-NEA,A20N,Airbus,A320 271NSL,Airbus A320 271NSL,0,Iberia Airlines,IBE,8969,2019
 346315,EC-NHJ,AS50,Airbus Helicopters,H-125 Ecureuil,Airbus Helicopters H-125 Ecureuil,1,Private,,1247,
 346408,EC-NHS,SIRA,Tecnam,P2002 Sierra,Tecnam P2002 Sierra,1,Private,,361,
 346414,EC-NKI,AS50,Airbus Helicopters,H125,Airbus Helicopters H125,0,Sky Helicopteros,HSY,8849,

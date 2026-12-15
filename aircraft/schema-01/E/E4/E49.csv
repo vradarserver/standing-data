@@ -1,5 +1,6 @@
 ﻿ICAO,Registration,ModelICAO,Manufacturer,Model,ManufacturerAndModel,IsPrivateOperator,Operator,AirlineCode,SerialNumber,YearBuilt
 E49260,PR-HID,TBM9,Daher,TBM-900,Daher TBM-900,1,Private,,1091,2015
+E4930D,PR-JQF,FA8X,Dassault,Falcon 8X,Dassault Falcon 8X,1,Private,,406,2015
 E49374,PR-RDG,E55P,Embraer,Phenom 300,Embraer Phenom 300,1,Private,,50500407,2017
 E493CB,PR-FJV,P46T,Piper,PA-46-M500,Piper PA-46-M500,1,Private,,4697632,2018
 E49439,PR-SMG,G150,Gulfstream Aerospace,G150,Gulfstream Aerospace G150,1,Private,,267,2008
@@ -44,6 +45,7 @@ E49830,PR-YJF,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Azul Linhas Aéreas Bra
 E49849,PS-LAA,B789,Boeing,787-9 Dreamliner,Boeing 787-9 Dreamliner,0,LATAM Chile,LAN,38483,2019
 E4984A,PS-GUA,TBM8,SOCATA,TBM-850,SOCATA TBM-850,0,Iaguara Agropecuaria,,442,2008
 E49866,PR-YSI,A20N,Airbus,A320-251N,Airbus A320-251N,0,Azul Linhas Aéreas Brasileiras,AZU,10804,2022
+E49872,PP-LIS,SR22,Cirrus,SR22 G6 GTS Carbon,Cirrus SR22 G6 GTS Carbon,1,Private,,05132,2022
 E49875,PS-WUC,B429,Bell,429 GlobalRanger,Bell 429 GlobalRanger,1,Private,,57402,2021
 E49876,PS-SJT,BE40,Hawker Beechcraft,400A,Hawker 400A,0,Solojet Aviação,,RK-140,1997
 E4987B,PS-GMR,P46T,Piper,PA-46-500TP Meridian M500,Piper PA-46-500TP Meridian M500,1,Private,,4697682,2021
@@ -136,6 +138,7 @@ E49C5A,PR-XBR,A20N,Airbus,A320-271N,Airbus A320-271N,0,TAM Brazilian Airlines,TA
 E49C71,PS-VMB,GLF5,Gulfstream,G550,Gulfstream G550,1,Private,,5551,2016
 E49C9F,PT-LYM,BE9T,Beech,F90 King Air,Beech F90 King Air,1,Private,,LA-185,1982
 E49CC4,PP-UGP,E55P,Embraer,Phenom 300,Embraer Phenom 300,1,Private,,50500782,
+E49CDB,PP-BEN,C510,Cessna,510 Citation Mustang,Cessna 510 Citation Mustang,1,Private,,510-0214,2009
 E49D07,PS-MPJ,C25M,Cessna,Citation M2,Cessna Citation M2,1,Private,,525-1148,2023
 E49D0E,PS-NPP,PC24,Pilatus,PC-24,Pilatus PC-24,0,Amaro Aviation,,311,2023
 E49D21,PS-AEQ,E295,Embraer,E195-E2,Embraer E195-E2,0,Azul Linhas Aéreas Brasileiras,AZU,19020107,2023

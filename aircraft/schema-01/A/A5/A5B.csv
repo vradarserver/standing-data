@@ -1,5 +1,6 @@
 ﻿ICAO,Registration,ModelICAO,Manufacturer,Model,ManufacturerAndModel,IsPrivateOperator,Operator,AirlineCode,SerialNumber,YearBuilt
 A5B078,N466FX,GLF4,Gulfstream Aerospace,GLF4,Gulfstream Aerospace GLF4,0,Flexjet,LXJ,4173,2009
+A5B100,N466MH,EC45,Airbus Helicopters,H145,Airbus Helicopters H145,1,Private,,,2025
 A5B154,N466QS,E55P,Embraer,Phenom 300,Embraer Phenom 300,0,NetJets,EJA,50500757,2023
 A5B2B0,N4663K,A333,Airbus,A330-343,Airbus A330-343,0,Alaska Airlines,ASA,1865,2018
 A5B3A7,N467AL,A21N,Airbus,A321-253NX,Airbus A321-253NX,0,American Airlines,AAL,11194,2022

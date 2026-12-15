@@ -1,3 +1,16 @@
 ﻿ICAO,Registration,ModelICAO,Manufacturer,Model,ManufacturerAndModel,IsPrivateOperator,Operator,AirlineCode,SerialNumber,YearBuilt
 4B7F3F,T-787,GL7T,Bombardier,BD-700 Global 7500,Bombardier BD-700 Global 7500,0,Swiss Air Force,SUI,70208,2024
+4B7F5F,V-634,PC6T,Pilatus,PC-6/B2-H2M,Pilatus PC-6/B2-H2M,0,Swiss Air Force,SUI,759,1976
+4B7F61,V-632,PC6T,Pilatus,PC-6 B2-H2M,Pilatus PC-6 B2-H2M,0,Swiss Air Force,SUI,751,1975
+4B7F74,A-914,PC7,Pilatus,PC-7,Pilatus PC-7,0,Swiss Air Force,SUI,322,
 4B7F9A,T-325,AS32,Eurocopter,Super Puma AS.332 M-1,Eurocopter Super Puma AS.332 M-1,0,Swiss Air Force,SUI,2367,1992
+4B7FA9,A-106,PC21,Pilatus,PC-21,Pilatus PC-21,0,Swiss Air Force,SUI,108,
+4B7FB6,A-934,PC7,Pilatus,PC-7,Pilatus PC-7,0,Swiss Air Force,SUI,342,
+4B7FC4,T-366,EC35,Eurocopter,EC635 P2+,Eurocopter EC635 P2+,0,Swiss Air Force,SUI,0780,2009
+4B7FC5,T-365,EC35,Eurocopter,EC635 P2+,Eurocopter EC635 P2+,0,Swiss Air Force,SUI,0774,2009
+4B7FD1,T-353,EC35,Eurocopter,EC635 P2+,Eurocopter EC635 P2+,0,Swiss Air Force,SUI,0529,2006
+4B7FD2,T-352,EC35,Eurocopter,EC635 VIP,Eurocopter EC635 VIP,0,Swiss Air Force,SUI,0685,2008
+4B7FD9,T-340,AS32,Eurocopter,Cougar AS.532 UL,Eurocopter Cougar AS.532 UL,0,Swiss Air Force,SUI,2554,2001
+4B7FDC,T-337,AS32,Eurocopter,Cougar AS.532 UL,Eurocopter Cougar AS.532 UL,0,Swiss Air Force,SUI,2542,
+4B7FDD,T-336,AS32,Eurocopter,Cougar AS.532 UL,Eurocopter Cougar AS.532 UL,0,Swiss Air Force,SUI,2541,
+4B7FDF,T-334,AS32,Eurocopter,Cougar AS.532 UL,Eurocopter Cougar AS.532 UL,0,Swiss Air Force,SUI,2534,

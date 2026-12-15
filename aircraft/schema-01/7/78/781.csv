@@ -8,6 +8,7 @@
 7810E8,B-8798,A319,Airbus,A319 133SL,Airbus A319 133SL,0,Sichuan Airlines,CSC,7711,2017
 781104,B-8968,A333,Airbus,A330-343,Airbus A330-343,0,China Eastern Airlines,CES,1788,2017
 781109,B-7377,B738,Boeing,737-86N,Boeing 737-86N,0,Fuzhou Airlines,FZA,60700,2017
+78110C,B-7400,B738,Boeing,737NG 800/W,Boeing 737NG 800/W,0,Shandong Airlines,CDG,43425,2017
 78113F,B-70PR,A119,Leonardo,AW119MKII,Leonardo AW119MKII,0,Shanghai Kingwing General Aviation,,14923,
 781167,B-3253,GLF4,Gulfstream Aerospace,G450,Gulfstream Aerospace G450,0,Deer Jet Beijing,BDJ,4301,2013
 781168,B-3239,GLF5,Gulfstream Aerospace,G550,Gulfstream Aerospace G550,0,Star Jet,CHJ,5553,2015
@@ -34,6 +35,7 @@
 7811E7,B-10PT,K100,Quest,Kodiak 100,Quest Kodiak 100,0,Guangdong Zhixing General Aviation,,100-0164,
 7811E8,B-3288,GLF6,Gulfstream Aerospace,G650,Gulfstream Aerospace G650,0,Sino Jet (Beijing) Company,JBE,6261,2016
 7811E9,B-3270,FA7X,Dassault,Falcon 7X,Dassault Falcon 7X,0,Shanghai Deer Jet Company,DER,279,2016
+7811F8,B-1498,B738,Boeing,737NG 800/W,Boeing 737NG 800/W,0,Shandong Airlines,CDG,43427,2017
 781210,B-3276,GLF6,Gulfstream Aerospace,G650 ER,Gulfstream Aerospace G650 ER,0,Shanghai Deer Jet Company,DER,6266,2016
 781224,B-001R,AJ27,Comac,ARJ-21-700,Comac ARJ-21-700,0,Comac,,,
 781226,B-8693,A319,Airbus,A319-133,Airbus A319-133,0,Sichuan Airlines,CSC,7827,2017
@@ -43,6 +45,7 @@
 78128E,B-3869,FA7X,Dassault,Falcon 7X,Dassault Falcon 7X,0,Shanghai Deer Jet Company,DER,109,2010
 781293,B-70MQ,G2CA,Guimbal,G-2 Cabri,Guimbal G-2 Cabri,1,Private,,1173,
 78129A,B-001S,AJ27,Comac,ARJ-21-700,Comac ARJ-21-700,0,Comac,,,
+78129C,B-1347,B738,Boeing,737NG 800/W,Boeing 737NG 800/W,0,Shandong Airlines,CDG,43429,2017
 7812A9,B-001T,AJ27,Comac,ARJ-21-700,Comac ARJ-21-700,0,Comac,,,
 7812BC,B-3271,GLF6,Gulfstream Aerospace,G650,Gulfstream Aerospace G650,0,Business Aviation Asia,UNA,6280,2017
 7812C1,B-1353,B738,Boeing,737NG 800/W,Boeing 737NG 800/W,0,Jiangxi Air,CJX,42952,2017
@@ -672,6 +675,9 @@
 781FB7,B-32F5,A20N,Airbus,A320-271N,Airbus A320-271N,0,Tianjin Airlines,GCR,11349,2023
 781FB8,B-32F6,A20N,Airbus,A320-251N,Airbus A320-251N,0,Tianjin Airlines,GCR,11391,2023
 781FB9,B-32F7,A20N,Airbus,A320-251N,Airbus A320-251N,0,Spring Airlines,CQH,11286,2023
+781FBA,B-72DT,A189,AgustaWestland,AW-189,AgustaWestland AW-189,0,China - Rescue and Salvage Bureau,,89016,
+781FBB,B-72DU,A189,Leonardo,AW-189,Leonardo AW-189,0,China - Rescue and Salvage Bureau,,89017,
+781FBC,B-72DV,A189,AgustaWestland,AW-189,AgustaWestland AW-189,0,China - Rescue and Salvage Bureau,,89018,
 781FBE,B-32F8,A359,Airbus,A350-941,Airbus A350-941,0,Sichuan Airlines,CSC,631,2023
 781FC1,B-919C,C919,Comac,C-919,Comac C-919,0,China Eastern Airlines,CES,00008,2023
 781FC3,B-223T,B77L,Boeing,777-F,Boeing 777-F,0,Air China Cargo,CAO,67835,2024

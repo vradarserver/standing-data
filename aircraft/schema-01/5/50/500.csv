@@ -180,7 +180,9 @@
 500407,T7-24P,PC24,Pilatus,PC-24,Pilatus PC-24,1,Private,,543,2024
 500416,T7-TBA,GL7T,Bombardier,Global 7500 (BD-700-2A12),Bombardier Global 7500 (BD-700-2A12),0,Avcon Jet San Marino,VAJ,70207,2024
 500419,T7-GHN,GLF6,Gulfstream Aerospace,G650ER,Gulfstream Aerospace G650ER,0,Deer Jet,DER,6503,2022
+50043E,T7-AFP,GLF5,Gulfstream Aerospace,G550,Gulfstream Aerospace G550,0,Alexjets San Marino,AXJ,5590,2019
 50044C,T7-PMM,GL7T,Bombardier,BD-700-2A12 Global 7500,Bombardier BD-700-2A12 Global 7500,1,Private,,70217,
+50045A,T7-TAF,GA7C,Gulfstream Aerospace,G700,Gulfstream G700,0,Empire Aviation San Marino,DWC,87045,2025
 500462,T7-178HT,GL7T,Bombardier,Global 7500,Bombardier Global 7500,0,Amber Aviation,TCI,70158,2023
 500464,T7-EITAN,GALX,Gulfstream,G200 Galaxy,Gulfstream G200 Galaxy,1,Private,,181,
 500469,T7-CDS,GLF5,Gulfstream Aerospace,G550,Gulfstream Aerospace G550,1,Private,,5057,
@@ -189,6 +191,7 @@
 500484,T7-AMA,GLEX,Bombardier,Global Express XRS,Bombardier Global Express XRS,1,Private,,9332,
 50048F,T7-PJ29,FA7X,Dassault,Falcon 7X,Dassault Falcon 7X,0,Luxaviation San Marino,LSM,122,
 500490,T7-ARES2,GLEX,Bombardier,Global 6000,Bombardier Global 6000,0,Jet Aviation Business Jets UAE,,9620,2014
+500494,T7-AFZ,GL7T,Bombardier,Global 7500,Bombardier Global 7500,0,Alexjets San Marino,AXJ,70030,2019
 50049A,T7-G45,GLF4,Gulfstream Aerospace,G450,Gulfstream Aerospace G450,1,Private,,4314,
 50049B,T7-BLV,B737,Boeing,737-79V BBJ,Boeing 737-79V BBJ,0,Flash Jet,,61040,2015
 5004A8,T7-ISZ,E190,Embraer,Lineage 1000,Embraer Lineage 1000,0,Flash Jet,,19000611,2013
@@ -196,3 +199,4 @@
 5004E3,T7-FBB,A320,Airbus,A320-233,Airbus A320-233,0,Middle East Airlines,MEA,07088,2016
 5004E4,T7-FBC,A320,Airbus,A320-233,Airbus A320-233,0,Middle East Airlines,MEA,07118,2016
 5004F0,T7-BMB,GLF5,Gulfstream Aerospace,G550,Gulfstream Aerospace G550,1,Private,,5366,2012
+5004F4,T7-Y8998,GA7C,Gulfstream Aerospace,G700,Gulfstream G700,0,ExecuJet Australia,,87098,2025

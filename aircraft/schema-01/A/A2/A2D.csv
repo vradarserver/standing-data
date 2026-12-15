@@ -1,7 +1,7 @@
 ﻿ICAO,Registration,ModelICAO,Manufacturer,Model,ManufacturerAndModel,IsPrivateOperator,Operator,AirlineCode,SerialNumber,YearBuilt
 A2D1CD,N281BB,CL60,Bombardier,Challenger 605,Bombardier Challenger 605,1,Private,,5906,2012
 A2D1E9,N281CE,G280,Gulfstream Aerospace,G280,Gulfstream Aerospace G280,1,Private,,2243,2022
-A2D234,N281FE,B763,Boeing,767-300F,Boeing 767-300F,0,Federal Express,FDX,66254,2022
+A2D234,N281FE,B763,Boeing,767-300F,Boeing 767-300F,0,FedEx Express,FDX,66254,2022
 A2D25E,N281GX,A320,Airbus,A320-214,Airbus A320-214,0,Global X,GXA,2830,2006
 A2D26C,N281HL,G280,Gulfstream Aerospace,G280,Gulfstream Aerospace G280,1,Private,,2258,2023
 A2D2D1,N281MM,GLF6,Gulfstream Aerospace,G650ER,Gulfstream Aerospace G650ER,0,Executive Jet Management,EJM,41508,2015
@@ -14,7 +14,7 @@ A2D764,N282WG,C25C,Cessna,Citation CJ4,Cessna Citation CJ4,1,Private,,525C0115,2
 A2D926,N283AF,PC12,Pilatus,PC-12 NGX,Pilatus PC-12 NGX,1,Private,,2283,2023
 A2D939,N283B,CL30,Bombardier,Challenger 300,Bombardier Challenger 300,1,Private,,20252,2008
 A2D957,N283CE,G280,Gulfstream Aerospace,G280,Gulfstream Aerospace G280,1,Private,,2226,2021
-A2D9A2,N283FE,B763,Boeing,767-300F,Boeing 767-300F,0,Federal Express,FDX,63142,2023
+A2D9A2,N283FE,B763,Boeing,767-300F,Boeing 767-300F,0,FedEx Express,FDX,63142,2023
 A2DADF,N283TX,E55P,Embraer,Phenom 300E,Embraer Phenom 300E,0,Summit Aviation,,50500626,2021
 A2DB26,N283WT,SR22,Cirrus,SR22,Cirrus SR22,1,Private,,3938,2013
 A2DD33,N284DS,GLEX,Bombardier,Global 6000,Bombardier Global 6000,1,Private,,9617,2014

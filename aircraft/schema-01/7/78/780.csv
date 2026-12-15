@@ -14,6 +14,7 @@
 7800D8,B-5135,B738,Boeing,737-84P(SF),Boeing 737-84P(SF),0,Tianjin Air Cargo,CTJ,32603,2005
 780104,B-8155,GLF4,Gulfstream Aerospace,G450,Gulfstream Aerospace G450,0,Nanshan Jet,NSJ,4154,2009
 780108,B-9876,DA40,Diamond,DA-40 Diamond Star,Diamond DA-40 Diamond Star,1,Private,,40-DS030,
+780111,B-6273,A321,Airbus,A321-231(PCF),Airbus A321-231(PCF),0,Sichuan Airlines,CSC,2809,2006
 780117,B-3373,CRJ2,Bombardier,Challenger 850,Bombardier Challenger 850,0,Suzhou Aviation,CBW,8112,2013
 78018D,B-HLM,A333,Airbus,A330-343,Airbus A330-343,0,Cathay Pacific,CPA,386,2000
 78018E,B-HLN,A333,Airbus,A330-343,Airbus A330-343,0,Cathay Pacific,CPA,389,2000
@@ -86,6 +87,7 @@
 78054D,B-000U,A20N,Airbus,A320-251N,Airbus A320-251N,0,Airbus Industrie,AIB,,
 78054E,B-000V,A20N,Airbus,A320-251N,Airbus A320-251N,0,Airbus Industrie,AIB,,
 78054F,B-000W,A20N,Airbus,A320-271N,Airbus A320-271N,0,Airbus Industrie,AIB,,
+78055E,B-5407,B738,Boeing,737-808(BCF),Boeing 737-808(BCF),0,SF Airlines,CSS,34967,2007
 780565,B-3151,E190,Embraer,EMB-190 LR,Embraer EMB-190 LR,0,Tianjin Airlines,GCR,19000268,2009
 780566,B-5439,B738,Boeing,737-808(SF),Boeing 737-808(SF),0,Tianjin Air Cargo,CTJ,34707,2006
 780581,B-5443,B738,Boeing,737NG 89L/W,Boeing 737NG 89L/W,0,Beijing Airlines,BJN,36746,2009
@@ -102,6 +104,7 @@
 780645,B-7696,CL60,Bombardier,Challenger 604,Bombardier Challenger 604,0,ZYB Lily Jet,MZT,5442,2000
 780646,B-8029,FA7X,Dassault,Falcon 7X,Dassault Falcon 7X,0,Business Aviation Asia,UNA,45,2008
 78065B,B-001Q,AJ27,Comac,ARJ-21-700,Comac ARJ-21-700,0,COMAC,,,
+780670,B-6680,A320,Airbus,A320 232,Airbus A320 232,0,Chongqing Airlines,CQN,4279,2010
 780671,B-6681,A320,Airbus,A320 214,Airbus A320 214,0,Chongqing Airlines,CQN,4365,2010
 78068A,B-6703,A320,Airbus,A320 214,Airbus A320 214,0,Chongqing Airlines,CQN,4396,2010
 7806A1,B-5549,B738,Boeing,737NG 86N/W,Boeing 737NG 86N/W,0,China United Airlines,CUA,37888,2010
@@ -151,6 +154,8 @@
 7808B4,B-5672,B738,Boeing,737NG 87L/W,Boeing 737NG 87L/W,0,Kunming Airlines,KNA,39154,2012
 7808B5,B-5673,B738,Boeing,737NG 87L/W,Boeing 737NG 87L/W,0,Kunming Airlines,KNA,39155,2012
 7808B9,B-7186,EC35,Airbus Helicopters,EC-135,Airbus Helicopters EC-135,0,Capital Helicopter,,1028,2013
+7808BD,B-6910,A320,Airbus,A320 232,Airbus A320 232,0,Chongqing Airlines,CQN,5061,2012
+7808BE,B-6911,A320,Airbus,A320 232,Airbus A320 232,0,Chongqing Airlines,CQN,5268,2012
 7808D8,B-8260,GLF5,Gulfstream Aerospace,G550,Gulfstream Aerospace G550,0,Nanshan Jet,NSJ,5373,2012
 7808E0,B-5686,B738,Boeing,737NG 84P/W,Boeing 737NG 84P/W,0,Chang'an Airlines,CGN,38156,2012
 7808E1,B-5687,B738,Boeing,737-84P,Boeing 737-84P,0,Chang'an Airlines,CGN,38157,2012
@@ -188,6 +193,8 @@
 780A82,B-LBH,A333,Airbus,A330 343E,Airbus A330 343E,0,Cathay Pacific,CPA,1567,2014
 780A93,B-LBI,A333,Airbus,A330-343,Airbus A330-343,0,Cathay Pacific,CPA,1598,2014
 780A95,B-LBK,A333,Airbus,A330-343,Airbus A330-343,0,Cathay Pacific,CPA,1621,2014
+780AC9,B-5750,B738,Boeing,737-85C,Boeing 737-85C,0,Hebei Airlines,HBH,38380,2013
+780AEB,B-2041,B77L,Boeing,777 F1B,Boeing 777 F1B,0,China Southern Airlines Cargo,CSG,41632,2013
 780AEC,B-2042,B77L,Boeing,777 F1B,Boeing 777 F1B,0,China Southern Airlines Cargo,CSG,41633,2013
 780AF9,B-8203,FA7X,Dassault,Falcon 7X,Dassault Falcon 7X,0,Sino Jet (Beijing) Company,JBE,193,2012
 780AFA,B-8278,GLF4,Gulfstream Aerospace,G450,Gulfstream Aerospace G450,0,Deer Jet,DER,4287,2012

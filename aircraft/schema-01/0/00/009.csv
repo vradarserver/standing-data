@@ -5,6 +5,7 @@
 00909B,ZS-BEV,PC12,Pilatus,PC-12 NGX,Pilatus PC-12 NGX,1,Private,,2246,
 009107,ZS-PVW,SR22,Cirrus,SR22,Cirrus SR22,1,Private,,1818,
 009125,ZS-MFJ,BE58,Beechcraft,Beech 58 Baron,Beechcraft Beech 58 Baron,1,Private,,TH-817,
+009142,ZS-TLS,M20T,Mooney,Bravo,Mooney Bravo,1,Private,,27-0217,
 00921D,ZS-ESE,S05R,SIAI-Marchetti,S.205-20/R,SIAI-Marchetti S.205-20/R,1,Private,,368,
 0092E6,ZS-YDE,E195,Embraer,ERJ-195AR,Embraer ERJ-195AR,0,Airlink,LNK,88,2007
 0092ED,ZS-NIU,PC6T,Pilatus,PC-6/B2-H4 Turbo Porter,Pilatus PC-6/B2-H4 Turbo Porter,0,South Africa - Police,,897,
@@ -15,6 +16,7 @@
 009427,ZS-BJW,E190,Embraer,E195-E2,Embraer E195-E2,0,Airlink,LNK,19020192,2025
 009488,ZT-REB,A119,AgustaWestland,AW119 Koala,AgustaWestland AW119 Koala,0,SA Red Cross Air Mercy Service,AMD,14827,
 0094D7,ZS-YDA,E190,Embraer,E195LR,Embraer E195LR,0,Airlink,LNK,19000765,2019
+009513,ZS-JRH,AC90,Rockwell,Turbo Commander 690B,Rockwell Turbo Commander 690B,1,Private,,11421,
 0095DE,ZS-JXD,C177,Cessna,177B Cardinal,Cessna 177B Cardinal,1,Private,,17702583,
 0096C6,ZS-ZWV,B738,Boeing,737-8K5,Boeing 737-8K5,0,Safair,SFR,,
 00978B,ZT-HIS,B407,Bell,407GXP,Bell 407GXP,1,Private,,,
@@ -26,15 +28,21 @@
 009884,ZS-GAK,JS1J,Jonker,JS1-C Revelation,Jonker JS1-C Revelation,1,Private,,1C-057,
 009893,ZS-SZD,A320,Airbus,A320-232,Airbus A320-232,0,South African Airways,SAA,6007,2014
 00995D,ZS-JFY,P28A,Piper,Cherokee Archer,Piper Cherokee Archer,1,Private,,,
+009993,ZU-KZC,SLG2,Sling,2 TD,Sling 2 TD,1,Private,,471DK,
 009999,ZS-FGH,PC12,Pilatus,PC-12 NGX,Pilatus PC-12 NGX,1,Private,,2180,
 0099EA,ZS-JUN,F2TH,Dassault,Falcon 2000LX,Dassault Falcon 2000LX,1,Private,,276,2011
 009A53,ZS-SZA,A320,Airbus,A320-232,Airbus A320-232,0,South African Airways,SAA,7213,2016
 009AD8,ZS-SZF,A320,Airbus,A320-232,Airbus A320-232,0,South African Airways,SAA,7262,2016
+009B06,ZS-KFL,C700,Cessna,Citation Longitude,Cessna Citation Longitude,1,Private,,,
 009BB9,ZS-KMI,C208,Cessna,208B Grand Caravan EX,Cessna 208B Grand Caravan EX,0,Federal Air,FDR,208B5743,
 009C6E,ZS-KTH,C525,Cessna,Citation CJ1+,Cessna Citation CJ1+,1,Private,,525-0669,
 009D4A,ZS-SZB,A320,Airbus,A320-232,Airbus A320-232,0,South African Airways,SAA,5680,2013
+009DB3,ZS-LFU,BE20,Beech,B200 Super King Air,Beech B200 Super King Air,0,AXIS Aviation,,BB-1018,1982
 009E06,ZS-SGZ,A320,Airbus,A320-232(WL),Airbus A320-232(WL),0,South African Airways,SAA,7988,2017
 009E21,ZS-LKA,E295,Embraer,E195-E2,Embraer E195-E2,0,Airlink,LNK,19020200,2025
+009E24,ZS-LKD,E295,Embraer,195-E2,Embraer 195-E2,0,Airlink,LNK,20230,2026
 009E26,ZS-LKF,E295,Embraer,195-E2,Embraer 195-E2,0,Airlink,LNK,19020231,2026
 009E27,ZS-LKG,E295,Embraer,E195-E2,Embraer E195-E2,0,Airlink,LNK,20229,2026
 009E2B,ZS-LKK,E295,Embraer,E195-E2,Embraer E195-E2,0,Airlink,LNK,20233,2026
+009F1D,ZS-LAC,FA50,Dessault,Falcon 50EX,Dessault Falcon 50EX,0,Guardian Air,GRA,257,1997
+009FE4,ZS-DGG,M20P,Mooney,Ovation 2 GX,Mooney Ovation 2 GX,1,Private,,29-0364,

@@ -28,6 +28,7 @@
 4D202B,9H-FOR,B734,Boeing,737-4Q8,Boeing 737-4Q8,0,AeroItalia,AEZ,24706,1991
 4D202D,9H-MAYA,DH8D,De Havilland Canada,Dash 8-400,De Havilland Canada Dash 8-400,0,SkyAlps,SWU,4248,2009
 4D2030,9H-SLL,A321,Airbus,A321-231,Airbus A321-231,0,SmartLynx Malta,LYX,02255,2004
+4D2035,9H-NEH,A20N,Airbus,A320-251N,Airbus A320-251N,0,KM Malta Airlines,KMM,12200,2024
 4D2038,9H-NEG,A20N,Airbus,A320-251N,Airbus A320-251N,0,KM Malta Airlines,KMM,12182,2024
 4D2039,9H-EINE,GL7T,Bombardier,Global Express 7500,Bombardier Global Express 7500,0,Sparfell Luftfahrt,LDX,70187,2024
 4D203A,9H-HFL,A332,Airbus,A330-223,Airbus A330-223,0,Hi Fly Malta,HFM,1002,2009
@@ -64,7 +65,7 @@
 4D2095,9H-QFO,B738,Boeing,737-8AS,Boeing 737-8AS,0,Malta Air,MAY,33633,2008
 4D2096,9H-QFN,B738,Boeing,737-8AS,Boeing 737-8AS,0,Malta Air,MAY,44780,2017
 4D209D,9H-COB,C25M,Cessna,525 Citation M2,Cessna 525 Citation M2,1,Private,,525-0937,2016
-4D209E,9H-TEQ,A321,Airbus,A321-211(P2F),Airbus A321-211(P2F),0,Titan Airways Malta,TMT,2060,2003
+4D209E,9H-ZTD,A321,Airbus,A321-211(P2F),Airbus A321-211(P2F),0,Titan Airways Malta,TMT,2060,2003
 4D209F,9H-GGG,B737,Boeing,737-7ZX(BBJ),Boeing 737-7ZX(BBJ),0,Jet Aviation Flight Services (Malta),,40119,2013
 4D20A0,9H-PEA,A21N,Airbus,A321-251N,Airbus A321-251N,0,PLAY Europe,FPE,08008,2018
 4D20A3,9H-TIW,PC12,Pilatus,PC-12 NGX,Pilatus PC-12 NGX,1,Private,,2431,2025
@@ -77,6 +78,7 @@
 4D20C6,9H-PEB,A21N,Airbus,A321-251N,Airbus A321-251N,0,PLAY Europe,FPE,07939,2018
 4D20DC,9H-XLB,A21N,Airbus,A321-271NY(XLR),Airbus A321-271NY(XLR),0,Wizz Air Malta,WMT,12501,2025
 4D20F3,9H-WMM,A21N,Airbus,A321-271NX,Airbus A321-271NX,0,Wizz Air Malta,WMT,12965,2025
+4D20FD,9H-WMQ,A21N,Airbus,A321-271NX,Airbus A321-271NX,0,Wizz Air Malta,WMT,12922,2025
 4D2100,9H-WMS,A21N,Airbus,A321-271NX,Airbus A321-271NX,0,Wizz Air Malta,WMT,12899,2025
 4D2115,9H-MIR,CL60,Bombardier,Challenger 604,Bombardier Challenger 604,0,HiFly Malta,HFM,5368,1998
 4D2136,9H-FCA,GLEX,Bombardier,Global 6000,Bombardier Global 6000,0,Albinati Aviation,ULC,9665,2014
@@ -86,6 +88,7 @@
 4D215A,9H-QFD,B738,Boeing,737-8AS,Boeing 737-8AS,0,Malta Air,MAY,36077,2007
 4D2162,9H-MAC,B735,Boeing,737-548,Boeing 737-548,0,ComLux Malta,MLM,24968,1990
 4D216A,9H-GPS,C56X,Cessna,Citation Excel,Cessna Citation Excel,0,Luxwing,LWG,560-5249,
+4D21B4,9H-PGS,FA7X,Dassault,Falcon 7X,Dassault Falcon 7X,1,Private,,255,2014
 4D21C8,9H-TJC,B738,Boeing,737-86N,Boeing 737-86N,0,Corendon Air Europe,CXI,38012,2011
 4D21C9,9H-HANSA,B738,Boeing,737-8K5,Boeing 737-8K5,0,AllianceJet,,37247,2008
 4D21CC,9H-OKO,GLF6,Gulfstream Aerospace,G650,Gulfstream Aerospace G650,0,Gestair Aviation Malta,GSM,6356,2018
@@ -93,6 +96,7 @@
 4D21D2,9H-GFP,B738,Boeing,737-89L,Boeing 737-89L,0,AeroItalia,AEZ,29878,1999
 4D21DD,9H-XLI,A21N,Airbus,A321-271NY(XLR),Airbus A321-271NY(XLR),0,Wizz Air Malta,WMT,12437,2025
 4D21E0,9H-XFW,A319,Airbus,A319-112,Airbus A319-112,0,Hi Fly Malta,HFM,3689,2008
+4D21F9,9H-LRSV,GLEX,Bombardier,Global 6500,Bombardier Global 6500,0,Air Corporate,CPV,60214,2026
 4D228E,9H-EMU,A320,Airbus,A320-214,Airbus A320-214,0,Airhub Airlines,GJM,1087,1999
 4D2295,9H-AVK,A20N,Airbus,A320-251N(ACJ),Airbus A320-251N(ACJ),0,ComLux Malta,MLM,9455,2020
 4D2298,9H-NFX,E550,Embraer,Praetor 600,Embraer Praetor 600,0,Flexjet Operations Malta,FJO,55020241,2025
@@ -354,7 +358,7 @@
 4D243B,9H-VCR,CL35,Bombardier,Challenger 350,Bombardier Challenger 350,1,Private,,20920,
 4D243C,9H-VCS,CL35,Bombardier,BD-100-1A10 Challenger 350,Bombardier BD-100-1A10 Challenger 350,0,Vistajet,VJT,20923,2022
 4D243D,9H-VIO,GL7T,Bombardier,Global 7500,Bombardier Global 7500,0,Vistajet,VJT,70115,2022
-4D243E,9H-AKA,B744,Boeing,747-45E(BDSF),Boeing 747-45E(BDSF),0,Saudia Cargo,SVA,27899,1995
+4D243E,9H-AKA,B744,Boeing,747-45E(BDSF),Boeing 747-45E(BDSF),0,Air Atlanta Europe,AAE,27899,1995
 4D243F,9H-SKW,C510,Cessna,510 Citation Mustang,Cessna 510 Citation Mustang,1,Private,,510-0022,
 4D2442,9H-HMJ,FA10,Dassault,Falcon 100,Dassault Falcon 100,0,Harmony Jets,HMJ,225,
 4D2443,9H-DEE,E190,Embraer,Lineage 1000,Embraer Lineage 1000,0,Air X Charter,AXY,19000683,

@@ -55,6 +55,7 @@
 151D9E,RA-73118,B738,Boeing,737-8LJ,Boeing 737-8LJ,0,Aeroflot,AFL,41198,2014
 151DA0,RA-73120,B738,Boeing,737-8LJ,Boeing 737-8LJ,0,Aeroflot,AFL,41218,2017
 151DA1,RA-73121,B738,Boeing,737-8LJ,Boeing 737-8LJ,0,Aeroflot,AFL,41203,2015
+151DA2,RA-73122,B738,Boeing,737-8LJ,Boeing 737-8LJ,0,Aeroflot,AFL,41204,2015
 151DA3,RA-73123,B738,Boeing,737-8LJ,Boeing 737-8LJ,0,Aeroflot,AFL,41207,2015
 151DA4,RA-73124,B738,Boeing,737-8LJ,Boeing 737-8LJ,0,Aeroflot,AFL,41209,2015
 151DA5,RA-73125,B738,Boeing,737-8LJ,Boeing 737-8LJ,0,Aeroflot,AFL,41210,2015
@@ -273,6 +274,7 @@
 151F0C,RA-73484,B739,Boeing,737-9GP(ER),Boeing 737-9GP(ER),0,Rossiya,SDM,43213,2018
 151F0D,RA-73485,B739,Boeing,737-9GP(ER),Boeing 737-9GP(ER),0,Rossiya,SDM,43214,2018
 151F11,RA-73489,B738,Boeing,737-83N,Boeing 737-83N,0,S7 Airlines,SBI,28239,2001
+151F36,RA-73526,GLEX,Bombardier,Global 6000,Bombardier Global 6000,0,Tulpar Air,RFE,9750,2015
 151F37,RA-73527,GLEX,Bombardier,BD-700-1A10 Global Express,Bombardier BD-700-1A10 Global Express,0,RusJet,RSJ,9136,2022
 151F39,RA-73529,GLEX,Bombardier,BD-700 Global Express,Bombardier BD-700 Global Express,0,RusJet,RSJ,9291,2008
 151F3A,RA-73530,GLEX,Bombardier,BD-700-1A11 Global 5500,Bombardier BD-700-1A11 Global 5500,1,Private,,60035,
@@ -285,6 +287,7 @@
 151F67,RA-73575,GLEX,Bombardier,Global 6500,Bombardier Global 6500,0,North-West Air Company,NWC,60014,2019
 151F69,RA-73577,GL5T,Bombardier,BD-700 Global 5000,Bombardier BD-700 Global 5000,1,Private,,9594,
 151F6F,RA-73583,CRJ2,Canadair,Challenger 850 (CL-600-2B19),Canadair Challenger 850 (CL-600-2B19),0,Dexter Air Taxi,DXT,8097,2008
+151F78,RA-73592,GL7T,Bombardier,Global 7500,Bombardier Global 7500,0,Tarp Aviation,RLA,70070,2020
 151F79,RA-73593,GLEX,Bombardier,Global 6500,Bombardier Global 6500,0,North-West Air Company,NWC,60033,2025
 151F7B,RA-73595,GL5T,Bombardier,BD-700 Global 5000,Bombardier BD-700 Global 5000,1,Private,,9315,
 151F7D,RA-73597,GLEX,Bombardier,Global Express,Bombardier Global Express,0,Jet Trans Aviation,JTC,9314,
