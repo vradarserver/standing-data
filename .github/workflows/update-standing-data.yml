@@ -1,0 +1,56 @@
+name: Update standing data
+
+on:
+  workflow_dispatch:
+    inputs:
+      push:
+        description: Commit and push the changes
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-standing-data
+
+jobs:
+  update:
+    runs-on: windows-latest
+    timeout-minutes: 30
+
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      - name: Build gitdb
+        run: dotnet build src/gitdb/gitdb.csproj -c Release
+
+      - name: Download the extract
+        run: |
+          curl --fail --silent --show-error --location --retry 5 --retry-delay 30 --retry-all-errors --output "$RUNNER_TEMP/extract.zip" https://www.virtualradarserver.co.uk/Files/vrs-standing-data.zip
+          unzip "$RUNNER_TEMP/extract.zip" -d "$RUNNER_TEMP/extract"
+
+      - name: Update the data files
+        run: src/gitdb/bin/Release/net48/gitdb.exe -update-repo -sqbFile "$RUNNER_TEMP/extract/vrs-standing-data.sqb" -folder . -maxAge 24
+
+      - name: Show the changes
+        run: |
+          git add --all -- aircraft airlines airports code-blocks countries model-type routes
+          git diff --cached --stat
+
+      - name: Commit and push
+        if: inputs.push
+        run: |
+          if git diff --cached --quiet; then
+            echo "Nothing has changed"
+          else
+            git config user.name "Virtual Radar Server SDM Site"
+            git config user.email "sdm@virtualradarserver.co.uk"
+            git commit --quiet --message "Standing data changes"
+            git push
+          fi

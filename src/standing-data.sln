@@ -14,6 +14,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		CleanObject.ps1 = CleanObject.ps1
 		Directory.Build.props = Directory.Build.props
 		run.bat = run.bat
+		..\.github\workflows\update-standing-data.yml = ..\.github\workflows\update-standing-data.yml
 	EndProjectSection
 EndProject
 Global
