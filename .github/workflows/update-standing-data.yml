@@ -1,6 +1,9 @@
 name: Update standing data
 
 on:
+  schedule:
+    - cron: '7 4 * * *'
+      timezone: Europe/London
   workflow_dispatch:
     inputs:
       push:
@@ -45,7 +48,7 @@ jobs:
           git diff --cached --stat
 
       - name: Commit and push
-        if: inputs.push
+        if: github.event_name == 'schedule' || inputs.push
         run: |
           if git diff --cached --quiet; then
             echo "Nothing has changed"
