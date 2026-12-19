@@ -33,7 +33,8 @@ jobs:
       - name: Download the extract
         run: |
           curl --fail --silent --show-error --location --retry 5 --retry-delay 30 --retry-all-errors --output "$RUNNER_TEMP/extract.zip" https://www.virtualradarserver.co.uk/Files/vrs-standing-data.zip
-          unzip "$RUNNER_TEMP/extract.zip" -d "$RUNNER_TEMP/extract"
+          mkdir "$RUNNER_TEMP/extract"
+          "$SYSTEMROOT/System32/tar.exe" -xf "$RUNNER_TEMP/extract.zip" -C "$RUNNER_TEMP/extract"
 
       - name: Update the data files
         run: src/gitdb/bin/Release/net48/gitdb.exe -update-repo -sqbFile "$RUNNER_TEMP/extract/vrs-standing-data.sqb" -folder . -maxAge 24
