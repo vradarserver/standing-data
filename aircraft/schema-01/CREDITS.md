@@ -7,21 +7,21 @@ Please note that credit files are updated less frequently than the data files.
 | Name                     | Contributions |
 | :--                      | --: |
 | `Peter Hutt`             | 5,255 |
-| `科罗娜`                    | 3,084 |
-| `aircraftenthusiast2000` | 2,400 |
+| `科罗娜`                    | 3,327 |
+| `aircraftenthusiast2000` | 2,417 |
 | `OSN`                    | 1,763 |
 | `Andrew`                 | 1,303 |
-| `Lanorge`                | 587 |
+| `Lanorge`                | 657 |
 | `EDDN`                   | 398 |
 | `SkyDiscovery`           | 352 |
 | `aircraftenthusiast20`   | 340 |
-| `BudBundi`               | 304 |
-| `vrsspotter73`           | 248 |
-| `andrw`                  | 232 |
-| `topoguido`              | 197 |
+| `BudBundi`               | 306 |
+| `vrsspotter73`           | 285 |
+| `andrw`                  | 237 |
+| `topoguido`              | 212 |
 | `Ljubo`                  | 151 |
 | `AH-1`                   | 133 |
-| `EDDT Manu`              | 105 |
+| `EDDT Manu`              | 106 |
 | `spotterblog`            | 104 |
 | `britiger`               | 93 |
 | `Gprad`                  | 82 |
@@ -29,9 +29,9 @@ Please note that credit files are updated less frequently than the data files.
 | `RZH`                    | 49 |
 | `Harry Dal Bello`        | 41 |
 | `deedeecee`              | 40 |
+| `Jayant Shah`            | 34 |
 | `wogman`                 | 31 |
 | `dziban molniya`         | 30 |
-| `Jayant Shah`            | 29 |
 | `is0bzc`                 | 27 |
 | `flybull`                | 24 |
 | `Gavin-D`                | 23 |
@@ -42,6 +42,8 @@ Please note that credit files are updated less frequently than the data files.
 | `Daniel.cornejo.campos`  | 16 |
 | `Susan Larson`           | 16 |
 | `aarvnb`                 | 14 |
+| `Datamix`                | 14 |
+| `redeshazer`             | 14 |
 | `bigrossco`              | 13 |
 | `Jonas`                  | 11 |
 | `soja`                   | 11 |
@@ -92,6 +94,7 @@ Please note that credit files are updated less frequently than the data files.
 | `ryanthomp`              | 2 |
 | `UA4WIY`                 | 2 |
 | `xv2b`                   | 2 |
+| `Yuki Matsui`            | 2 |
 | `Alan Edwards`           | 1 |
 | `Andy Lodge`             | 1 |
 | `arcticfox.92`           | 1 |
@@ -101,7 +104,6 @@ Please note that credit files are updated less frequently than the data files.
 | `Blackeye`               | 1 |
 | `caro-ed`                | 1 |
 | `Cheyenne`               | 1 |
-| `Datamix`                | 1 |
 | `dc10`                   | 1 |
 | `Derek Bertram`          | 1 |
 | `dpedwards`              | 1 |
@@ -123,7 +125,6 @@ Please note that credit files are updated less frequently than the data files.
 | `Phillip Rohmberger`     | 1 |
 | `pykman`                 | 1 |
 | `ranger15`               | 1 |
-| `redeshazer`             | 1 |
 | `Santi_levt`             | 1 |
 | `Skiprat`                | 1 |
 | `strnmn`                 | 1 |

@@ -6,10 +6,10 @@ Please note that credit files are updated less frequently than the data files.
 
 | Name                    | Contributions |
 | :--                     | --: |
-| `Andrew`                | 448 |
-| `PietD`                 | 277 |
-| `科罗娜`                   | 178 |
-| `Lanorge`               | 143 |
+| `Andrew`                | 452 |
+| `PietD`                 | 280 |
+| `科罗娜`                   | 185 |
+| `Lanorge`               | 144 |
 | `britiger`              | 102 |
 | `EDDG`                  | 90 |
 | `vand`                  | 86 |
@@ -29,6 +29,7 @@ Please note that credit files are updated less frequently than the data files.
 | `TEMU1086`              | 8 |
 | `Phillip Rohmberger`    | 7 |
 | `squawk7000`            | 7 |
+| `doctorx`               | 6 |
 | `Gavin-D`               | 6 |
 | `Rosen85`               | 6 |
 | `tardoe`                | 6 |
@@ -43,6 +44,7 @@ Please note that credit files are updated less frequently than the data files.
 | `Dauren`                | 3 |
 | `EGPD1701`              | 3 |
 | `flygfantast`           | 3 |
+| `Markus`                | 3 |
 | `McBridden`             | 3 |
 | `Paul C`                | 3 |
 | `SuperAkari`            | 3 |
@@ -59,7 +61,6 @@ Please note that credit files are updated less frequently than the data files.
 | `jcott`                 | 2 |
 | `Kenneth`               | 2 |
 | `Kjella0226`            | 2 |
-| `Markus`                | 2 |
 | `RCN_BC`                | 2 |
 | `RZH`                   | 2 |
 | `spotterblog`           | 2 |

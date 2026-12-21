@@ -7,9 +7,9 @@ Please note that credit files are updated less frequently than the data files.
 | Name                           | Contributions |
 | :--                            | --: |
 | `PietD`                        | 262 |
-| `科罗娜`                          | 84 |
+| `科罗娜`                          | 86 |
 | `EDDG`                         | 61 |
-| `vand`                         | 58 |
+| `vand`                         | 59 |
 | `DennyCrane`                   | 35 |
 | `Andrew`                       | 29 |
 | `Lanorge`                      | 14 |

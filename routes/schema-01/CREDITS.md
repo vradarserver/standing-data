@@ -8,24 +8,24 @@ Please note that credit files are updated less frequently than the data files.
 | :--                            | --: |
 | `dirkhh`                       | 434,221 |
 | `PietD`                        | 175,084 |
-| `vand`                         | 92,931 |
-| `科罗娜`                          | 46,204 |
+| `vand`                         | 93,948 |
+| `科罗娜`                          | 46,415 |
 | `Pascal Ensinck`               | 26,317 |
 | `EDDG`                         | 24,175 |
-| `Lanorge`                      | 22,719 |
-| `sib64`                        | 21,546 |
+| `Lanorge`                      | 22,783 |
+| `sib64`                        | 21,554 |
 | `Slavi`                        | 21,166 |
 | `Phillip Rohmberger`           | 16,559 |
 | `Jon Fear`                     | 13,572 |
 | `bigrossco`                    | 10,853 |
-| `aircraftenthusiast2000`       | 10,342 |
+| `aircraftenthusiast2000`       | 10,543 |
 | `SteveF`                       | 9,822 |
 | `Neboknede`                    | 9,385 |
 | `Markus`                       | 8,990 |
 | `huebi77`                      | 7,401 |
 | `Bernie`                       | 7,005 |
+| `EDDT Manu`                    | 6,158 |
 | `McBridden`                    | 6,135 |
-| `EDDT Manu`                    | 6,075 |
 | `AP100`                        | 5,091 |
 | `elljay`                       | 4,631 |
 | `MartinC`                      | 4,467 |
@@ -33,7 +33,7 @@ Please note that credit files are updated less frequently than the data files.
 | `CharlieAlpha`                 | 3,369 |
 | `Serge F4IPO`                  | 3,297 |
 | `Jordy`                        | 3,257 |
-| `Gavin-D`                      | 3,190 |
+| `Gavin-D`                      | 3,196 |
 | `Thomas S.`                    | 3,040 |
 | `Bokworks`                     | 2,870 |
 | `Robert G. Schaffrath`         | 2,688 |
@@ -63,10 +63,10 @@ Please note that credit files are updated less frequently than the data files.
 | `sesom`                        | 1,375 |
 | `Jason`                        | 1,374 |
 | `paradiselost`                 | 1,352 |
-| `Daniel.cornejo.campos`        | 1,331 |
+| `Daniel.cornejo.campos`        | 1,332 |
 | `Andrew`                       | 1,220 |
-| `Mark Taylor`                  | 1,209 |
-| `gabo03`                       | 1,166 |
+| `Mark Taylor`                  | 1,214 |
+| `gabo03`                       | 1,177 |
 | `laurent`                      | 1,136 |
 | `rwinterhoff`                  | 1,130 |
 | `pmaj`                         | 1,128 |
@@ -98,7 +98,7 @@ Please note that credit files are updated less frequently than the data files.
 | `lenovoparts`                  | 617 |
 | `Soe Min Htet`                 | 609 |
 | `Peter Za, PhD`                | 581 |
-| `kirkmayers`                   | 570 |
+| `kirkmayers`                   | 576 |
 | `topoguido`                    | 553 |
 | `Eburg 912`                    | 549 |
 | `mouflonwrangler1`             | 547 |
@@ -183,11 +183,11 @@ Please note that credit files are updated less frequently than the data files.
 | `Thomas G.`                    | 154 |
 | `MGooden`                      | 153 |
 | `URKK`                         | 148 |
+| `vrsspotter73`                 | 146 |
 | `CYOW-b`                       | 145 |
 | `dc10`                         | 145 |
 | `jose fernandes`               | 145 |
 | `aircraftenthusiast20`         | 143 |
-| `vrsspotter73`                 | 142 |
 | `msunz`                        | 141 |
 | `YO5CRQ`                       | 138 |
 | `skyhawk`                      | 137 |
@@ -227,12 +227,14 @@ Please note that credit files are updated less frequently than the data files.
 | `antonioag`                    | 87 |
 | `DOSDANE`                      | 87 |
 | `NE_MilAir`                    | 86 |
+| `Renétje`                      | 84 |
 | `BC`                           | 82 |
 | `Dmitry`                       | 82 |
 | `Benjamin92240`                | 81 |
 | `Jens Erik Widén`              | 80 |
 | `Renato Nagg`                  | 80 |
 | `RZH`                          | 80 |
+| `doctorx`                      | 79 |
 | `Lector`                       | 79 |
 | `HSran`                        | 77 |
 | `Planespotter6`                | 77 |
@@ -240,12 +242,12 @@ Please note that credit files are updated less frequently than the data files.
 | `ZxTx,Veles,Macedonia`         | 76 |
 | `Sebastian`                    | 73 |
 | `Christian Borchmann-Backhaus` | 72 |
+| `rpedersen360`                 | 72 |
 | `slubke`                       | 72 |
 | `Edward Gaudion`               | 71 |
 | `ez_duce`                      | 71 |
 | `Forssi`                       | 71 |
 | `Nightwish`                    | 71 |
-| `Renétje`                      | 71 |
 | `Joel Harris`                  | 69 |
 | `CWesley`                      | 68 |
 | `dboivent`                     | 68 |
@@ -265,7 +267,6 @@ Please note that credit files are updated less frequently than the data files.
 | `Chris Gault`                  | 61 |
 | `EDLM`                         | 61 |
 | `LU4CN`                        | 60 |
-| `doctorx`                      | 57 |
 | `Steve Martin`                 | 57 |
 | `Samuel Rodriguez`             | 56 |
 | `wogggieee`                    | 54 |
@@ -359,6 +360,7 @@ Please note that credit files are updated less frequently than the data files.
 | `SomeGen`                      | 26 |
 | `Bourne`                       | 25 |
 | `Dan Haas`                     | 25 |
+| `Flightseen`                   | 25 |
 | `LunarShadow`                  | 25 |
 | `zhoujinshi`                   | 25 |
 | `acselman`                     | 24 |
@@ -370,10 +372,8 @@ Please note that credit files are updated less frequently than the data files.
 | `bpmz28`                       | 23 |
 | `Bungalow`                     | 23 |
 | `Daniel Crow`                  | 23 |
-| `Flightseen`                   | 23 |
 | `FrankR`                       | 23 |
 | `OA4BQK`                       | 23 |
-| `rpedersen360`                 | 23 |
 | `Sarah S`                      | 23 |
 | `Werner Baumann`               | 23 |
 | `flightlive`                   | 22 |
