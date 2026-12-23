@@ -6,9 +6,9 @@ E493CB,PR-FJV,P46T,Piper,PA-46-M500,Piper PA-46-M500,1,Private,,4697632,2018
 E49439,PR-SMG,G150,Gulfstream Aerospace,G150,Gulfstream Aerospace G150,1,Private,,267,2008
 E494A6,2858,E390,Embraer,EMB 390KC,Embraer EMB 390KC,0,Brazilian Air Force,BRS,390-00009,2023
 E49502,PP-BLK,BE20,Textron Aviation,King Air 200GT,Textron Aviation King Air 200GT,1,Private,,BY-343,2018
-E49522,PR-XMX,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,61586,2021
-E49523,PR-XMW,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,60237,2021
-E49524,PR-XMV,B737,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,61585,2021
+E49522,PR-XMX,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,61586,2021
+E49523,PR-XMW,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,60237,2021
+E49524,PR-XMV,B737,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,61585,2021
 E49539,PR-ANV,A339,Airbus,A330-941,Airbus A330-941,0,Azul Linhas Aéreas Brasileiras,AZU,1952,2020
 E49565,PR-OMZ,SR22,Cirrus Design,SR22,Cirrus Design SR22,0,FlyUni,,3041,2008
 E4958B,PP-IFF,EC45,Airbus Helicopters,H145,Airbus Helicopters H145,1,Private,,20040,2015
@@ -17,7 +17,7 @@ E495CE,PR-HVD,LJ75,Learjet,75,Learjet 75,1,Private,,45-477,2014
 E4962C,PP-WYD,R66,Robinson,R66 Turbine,Robinson R66 Turbine,1,Private,,0930,2019
 E4962E,PR-YJD,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Azul Linhas Aéreas Brasileiras,AZU,10173,2021
 E4967F,PS-AEI,E295,Embraer,E195-E2,Embraer E195-E2,0,Azul Linhas Aéreas Brasileiras,AZU,19020077,2022
-E49686,PR-GEU,B737,Boeing,737-752,Boeing 737-752,0,Gol Transportes Aéreos,GLO,34295,2005
+E49686,PR-GEU,B737,Boeing,737-752,Boeing 737-752,0,GOL Linhas Aéreas,GLO,34295,2005
 E49697,PR-XBG,A20N,Airbus,A320-271N,Airbus A320-271N,0,TAM Brazilian Airlines,TAM,11725,2023
 E49698,PR-XBH,A20N,Airbus,A320-271N,Airbus A320-271N,0,TAM Brazilian Airlines,TAM,11597,2023
 E49699,PR-YSH,A20N,Airbus,A320-251N,Airbus A320-251N,0,Azul Linhas Aéreas Brasileiras,AZU,10582,2021
@@ -37,7 +37,7 @@ E497AE,PR-YJE,A21N,Airbus,A321-251NX(LR),Airbus A321-251NX(LR),0,Azul Linhas Aé
 E497BE,PS-BDJ,GLF5,Gulfstream Aerospace,G550,Gulfstream Aerospace G550,1,Private,,5118,2006
 E497E0,PS-AGA,GLF5,Gulfstream Aerospace,G550,Gulfstream Aerospace G550,0,Helistar Taxi Aereo,,5382,
 E497E2,PS-FMV,GLF5,Gulfstream,G550,Gulfstream G550,1,Private,,5322,2011
-E497E7,PS-GPA,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,43615,2018
+E497E7,PS-GPA,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,43615,2018
 E49809,PS-PHI,BE20,Beechcraft,King Air 250,Beechcraft King Air 250,1,Private,,BY-227,2014
 E49819,PS-TEC,BE40,Hawker Beechcraft,400XP,Hawker 400XP,1,Private,,RK-389,
 E4981D,PS-WYD,E50P,Embraer,Phenom 100EV,Embraer Phenom 100EV,1,Private,,,
@@ -50,12 +50,12 @@ E49875,PS-WUC,B429,Bell,429 GlobalRanger,Bell 429 GlobalRanger,1,Private,,57402,
 E49876,PS-SJT,BE40,Hawker Beechcraft,400A,Hawker 400A,0,Solojet Aviação,,RK-140,1997
 E4987B,PS-GMR,P46T,Piper,PA-46-500TP Meridian M500,Piper PA-46-500TP Meridian M500,1,Private,,4697682,2021
 E49887,PS-AAV,GLF5,Gulfstream,Aerospace GV-SP,Gulfstream Aerospace GV-SP,1,Private,,5124,
-E49889,PS-GPN,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,65054,2021
-E4988B,PS-GPM,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,65053,2019
-E4988D,PS-GPK,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,60202,2019
-E4988E,PS-GPJ,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,60220,2019
-E4988F,PS-GPI,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44348,2019
-E49890,PS-GPH,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44310,2019
+E49889,PS-GPN,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,65054,2021
+E4988B,PS-GPM,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,65053,2019
+E4988D,PS-GPK,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,60202,2019
+E4988E,PS-GPJ,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,60220,2019
+E4988F,PS-GPI,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44348,2019
+E49890,PS-GPH,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44310,2019
 E498A7,PR-BCR,GLF5,Gulfstream,G550,Gulfstream G550,1,Private,,5442,2013
 E498B0,PR-AKN,AT76,ATR,72-600,ATR 72-600,0,Azul Linhas Aéreas Brasileiras,AZU,1596,2020
 E498B1,PR-AKM,AT76,ATR,72-600,ATR 72-600,0,Azul Linhas Aéreas Brasileiras,AZU,1594,2020
@@ -74,9 +74,9 @@ E49934,FAB1368,TUCA,Embraer,T-27M Tucano,Embraer T-27M Tucano,0,Brazilian Air Fo
 E49947,FAB1414,TUCA,Embraer,T-27M Tucano,Embraer T-27M Tucano,0,Brazilian Air Force,BRS,312183,1986
 E49948,FAB1341,TUCA,Embraer,T-27M Tucano,Embraer T-27M Tucano,0,Brazilian Air Force,BRS,312055,1984
 E49952,PP-BFB,GL7T,Bombardier,Global 7500,Bombardier Global 7500,1,Private,,70108,
-E49956,PS-GPD,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44861,2018
-E49957,PS-GPG,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44862,2018
-E49958,PS-GPE,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,60703,2018
+E49956,PS-GPD,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44861,2018
+E49957,PS-GPG,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44862,2018
+E49958,PS-GPE,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,60703,2018
 E4995D,PS-MIB,C25M,Cessna,525 Citation M2,Cessna 525 Citation M2,0,Timbro Trading,,525-0941,2017
 E4996D,PS-MAM,GLF5,Gulfstream Aerospace,G550,Gulfstream Aerospace G550,1,Private,,5609,2020
 E4997C,PR-XBI,A20N,Airbus,A320-271N,Airbus A320-271N,1,Private,,10949,2022
@@ -112,14 +112,14 @@ E49AF4,PR-YSO,A20N,Airbus,A320-251N,Airbus A320-251N,0,Azul Linhas Aéreas Brasi
 E49B00,PS-HIN,BE40,Hawker Beechcraft,400A,Hawker Beechcraft 400A,0,Black Taxi Aereo,,RK-243,
 E49B0A,PS-PJM,GLF5,Gulfstream,G550,Gulfstream G550,1,Private,,5334,2011
 E49B34,PS-SLP,ASTR,Gulfstream,G100,Gulfstream G100,1,Private,,082,1996
-E49B51,PS-GRA,A339,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44031,2023
-E49B52,PS-GRB,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44021,2023
-E49B53,PS-GRC,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44023,2023
+E49B51,PS-GRA,A339,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44031,2023
+E49B52,PS-GRB,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44021,2023
+E49B53,PS-GRC,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44023,2023
 E49B81,PR-YXC,AT76,ATR,-72-212A (600),ATR-72-212A (600),0,Azul Linhas Aéreas Brasileiras,AZU,1667,2023
 E49B8D,PS-MEG,SR22,Cirrus,SR-22,Cirrus SR-22,0,FLEXIVEL INDUSTRIA E COMERCIO LTDA,,9203,2023
 E49B9F,PS-APM,GLEX,Bombardier,Global 6000,Bombardier Global 6000,1,Private,,9875,2019
 E49BA3,PS-AGM,P46T,Piper,PA-46-500TP Meridian M500,Piper PA-46-500TP Meridian M500,1,Private,,4697694,2023
-E49BAF,PS-GRD,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44032,2024
+E49BAF,PS-GRD,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44032,2024
 E49BB1,PS-MFJ,BE20,Beechcraft,200 King Air 260,Beechcraft 200 King Air 260,1,Private,,BY-464,2023
 E49BBA,PS-SFR,E550,Embraer,EMB-550 Praetor 600,Embraer EMB-550 Praetor 600,1,Private,,55020175,
 E49BE1,PS-CTE,C208,Cessna,Grand Caravan EX,Cessna Grand Caravan EX,1,Private,,208B5726,2023
@@ -159,10 +159,10 @@ E49EC9,PR-YSR,A20N,Airbus,A320-251N,Airbus A320-251N,0,Azul Linhas Aéreas Brasi
 E49ECA,PR-YSQ,A20N,Airbus,A320-251N,Airbus A320-251N,0,Azul Linhas Aéreas Brasileiras,AZU,12007,
 E49ED0,PT-YML,B06,Bell,206L-4 LongRanger IV,Bell 206L-4 LongRanger IV,1,Private,,52190,1997
 E49ED5,PR-XBT,A20N,Airbus,A320-271N,Airbus A320-271N,0,TAM Brazilian Airlines,TAM,12259,2024
-E49EEC,PS-GRI,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44039,2025
-E49EED,PS-GRL,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44038,2025
-E49EF0,PS-GRH,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44033,2024
-E49EF1,PS-GRJ,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Gol Transportes Aéreos,GLO,44040,2025
+E49EEC,PS-GRI,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44039,2025
+E49EED,PS-GRL,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44038,2025
+E49EF0,PS-GRH,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44033,2024
+E49EF1,PS-GRJ,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,GOL Linhas Aéreas,GLO,44040,2025
 E49F2F,PR-BBR,LJ75,Learjet,75,Learjet 75,1,Private,,45-567,2018
 E49F3F,PR-REH,EC45,Airbus Helicopters,H145,Airbus Helicopters H145,1,Private,,21325,2024
 E49F44,PS-AEU,E295,Embraer,E195-E2,Embraer E195-E2,0,Azul Linhas Aéreas Brasileiras,AZU,19020132,2024
