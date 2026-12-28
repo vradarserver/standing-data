@@ -23,13 +23,13 @@ Please note that credit files are updated less frequently than the data files.
 | `nik`                   | 11 |
 | `Soe Min Htet`          | 11 |
 | `OSN`                   | 10 |
+| `doctorx`               | 8 |
 | `Jens Erik Widén`       | 8 |
 | `Mickael H.`            | 8 |
 | `Slavi`                 | 8 |
 | `TEMU1086`              | 8 |
 | `Phillip Rohmberger`    | 7 |
 | `squawk7000`            | 7 |
-| `doctorx`               | 6 |
 | `Gavin-D`               | 6 |
 | `Rosen85`               | 6 |
 | `tardoe`                | 6 |

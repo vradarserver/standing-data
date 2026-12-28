@@ -7,15 +7,15 @@ Please note that credit files are updated less frequently than the data files.
 | Name                     | Contributions |
 | :--                      | --: |
 | `Peter Hutt`             | 5,255 |
-| `科罗娜`                    | 3,327 |
-| `aircraftenthusiast2000` | 2,417 |
+| `科罗娜`                    | 3,329 |
+| `aircraftenthusiast2000` | 2,418 |
 | `OSN`                    | 1,763 |
 | `Andrew`                 | 1,303 |
-| `Lanorge`                | 657 |
+| `Lanorge`                | 666 |
 | `EDDN`                   | 398 |
 | `SkyDiscovery`           | 352 |
 | `aircraftenthusiast20`   | 340 |
-| `BudBundi`               | 306 |
+| `BudBundi`               | 307 |
 | `vrsspotter73`           | 285 |
 | `andrw`                  | 237 |
 | `topoguido`              | 212 |

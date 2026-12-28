@@ -6,25 +6,25 @@ Please note that credit files are updated less frequently than the data files.
 
 | Name                           | Contributions |
 | :--                            | --: |
-| `dirkhh`                       | 434,221 |
+| `dirkhh`                       | 440,333 |
 | `PietD`                        | 175,084 |
-| `vand`                         | 93,948 |
-| `科罗娜`                          | 46,415 |
+| `vand`                         | 95,143 |
+| `科罗娜`                          | 46,432 |
 | `Pascal Ensinck`               | 26,317 |
 | `EDDG`                         | 24,175 |
-| `Lanorge`                      | 22,783 |
-| `sib64`                        | 21,554 |
+| `Lanorge`                      | 22,852 |
+| `sib64`                        | 21,564 |
 | `Slavi`                        | 21,166 |
 | `Phillip Rohmberger`           | 16,559 |
 | `Jon Fear`                     | 13,572 |
 | `bigrossco`                    | 10,853 |
-| `aircraftenthusiast2000`       | 10,543 |
+| `aircraftenthusiast2000`       | 10,743 |
 | `SteveF`                       | 9,822 |
 | `Neboknede`                    | 9,385 |
-| `Markus`                       | 8,990 |
+| `Markus`                       | 9,012 |
 | `huebi77`                      | 7,401 |
 | `Bernie`                       | 7,005 |
-| `EDDT Manu`                    | 6,158 |
+| `EDDT Manu`                    | 6,240 |
 | `McBridden`                    | 6,135 |
 | `AP100`                        | 5,091 |
 | `elljay`                       | 4,631 |
@@ -33,7 +33,7 @@ Please note that credit files are updated less frequently than the data files.
 | `CharlieAlpha`                 | 3,369 |
 | `Serge F4IPO`                  | 3,297 |
 | `Jordy`                        | 3,257 |
-| `Gavin-D`                      | 3,196 |
+| `Gavin-D`                      | 3,207 |
 | `Thomas S.`                    | 3,040 |
 | `Bokworks`                     | 2,870 |
 | `Robert G. Schaffrath`         | 2,688 |
@@ -66,7 +66,7 @@ Please note that credit files are updated less frequently than the data files.
 | `Daniel.cornejo.campos`        | 1,332 |
 | `Andrew`                       | 1,220 |
 | `Mark Taylor`                  | 1,214 |
-| `gabo03`                       | 1,177 |
+| `gabo03`                       | 1,213 |
 | `laurent`                      | 1,136 |
 | `rwinterhoff`                  | 1,130 |
 | `pmaj`                         | 1,128 |
@@ -213,7 +213,9 @@ Please note that credit files are updated less frequently than the data files.
 | `nolatron`                     | 107 |
 | `RUS`                          | 107 |
 | `mekkawi`                      | 106 |
+| `rpedersen360`                 | 106 |
 | `gerault`                      | 104 |
+| `doctorx`                      | 102 |
 | `Nagg`                         | 102 |
 | `hangyong`                     | 100 |
 | `AdriBrum`                     | 99 |
@@ -234,7 +236,6 @@ Please note that credit files are updated less frequently than the data files.
 | `Jens Erik Widén`              | 80 |
 | `Renato Nagg`                  | 80 |
 | `RZH`                          | 80 |
-| `doctorx`                      | 79 |
 | `Lector`                       | 79 |
 | `HSran`                        | 77 |
 | `Planespotter6`                | 77 |
@@ -242,7 +243,6 @@ Please note that credit files are updated less frequently than the data files.
 | `ZxTx,Veles,Macedonia`         | 76 |
 | `Sebastian`                    | 73 |
 | `Christian Borchmann-Backhaus` | 72 |
-| `rpedersen360`                 | 72 |
 | `slubke`                       | 72 |
 | `Edward Gaudion`               | 71 |
 | `ez_duce`                      | 71 |
@@ -356,11 +356,11 @@ Please note that credit files are updated less frequently than the data files.
 | `msperrin`                     | 28 |
 | `NZCH`                         | 28 |
 | `TuffyDK`                      | 27 |
+| `Flightseen`                   | 26 |
 | `gg333`                        | 26 |
 | `SomeGen`                      | 26 |
 | `Bourne`                       | 25 |
 | `Dan Haas`                     | 25 |
-| `Flightseen`                   | 25 |
 | `LunarShadow`                  | 25 |
 | `zhoujinshi`                   | 25 |
 | `acselman`                     | 24 |
