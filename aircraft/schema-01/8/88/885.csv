@@ -13,6 +13,7 @@
 88511A,HS-THZ,A359,Airbus,A350-941,Airbus A350-941,0,Thai Airways International,THA,168,2017
 8851E1,HS-TOA,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,12846,2025
 8851E2,HS-TOB,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,12942,2026
+8851E3,HS-TOC,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,12972,2026
 8851E4,HS-TOD,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13073,2026
 8851E5,HS-TOE,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13060,2026
 8851E6,HS-TOF,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13087,2026
@@ -20,10 +21,12 @@
 8851E8,HS-TOH,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13136,2026
 8851E9,HS-TOI,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13155,2026
 8851EA,HS-TOJ,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13279,2026
+8851EB,HS-TOK,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13207,2026
 8851EC,HS-TOL,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13337,2026
 8851EE,HS-TON,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13387,2026
 8851EF,HS-TOO,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13405,2026
 8851F1,HS-TOQ,A21N,Airbus,A321-251NX,Airbus A321-251NX,0,Thai Airways International,THA,13454,2026
+88522A,HS-TQJ,B788,Boeing,787-8 Dreamliner,Boeing 787-8 Dreamliner,0,Thai Airways International,THA,34926,2013
 885283,HS-TTC,B77W,Boeing,777-300ER,Boeing 777-300ER,0,Thai Airways International,THA,66586,2022
 8852E3,HS-TWC,B789,Boeing,787-9 Dreamliner,Boeing 787-9 Dreamliner,0,Thai Airways International,THA,62739,2018
 8852E4,HS-TWD,B789,Boeing,787-9 Dreamliner,Boeing 787-9 Dreamliner,0,Thai Airways International,THA,62725,2018
@@ -31,6 +34,8 @@
 8852E6,HS-TWF,B789,Boeing,787-9 Dreamliner,Boeing 787-9 Dreamliner,0,Thai Airways International,THA,60298,2026
 8852E7,HS-TWG,B789,Boeing,787-9 Dreamliner,Boeing 787-9 Dreamliner,0,Thai Airways International,THA,60292,2026
 8852E8,HS-TWH,B789,Boeing,787-9 Dreamliner,Boeing 787-9 Dreamliner,0,Thai Airways International,THA,60299,2026
+885941,HS-VJA,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Thai Vietjet Air,TVJ,63883,2026
+885942,HS-VJB,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Thai Vietjet Air,TVJ,63886,2026
 885972,HS-VKR,A321,Airbus,A321-211,Airbus A321-211,0,VietJet Air,VJC,6968,2015
 885973,HS-VKS,A320,Airbus,A320-214,Airbus A320-214,0,VietJet Air,VJC,6184,2014
 885974,HS-VKT,A320,Airbus,A320-214,Airbus A320-214,0,VietJet Air,VJC,5879,2010
@@ -56,3 +61,5 @@
 885B56,HS-VZV,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Thai Vietjet Air,TVJ,67957,2026
 885B57,HS-VZW,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Thai Vietjet Air,TVJ,67958,2026
 885B58,HS-VZX,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Thai Vietjet Air,TVJ,63880,2026
+885B59,HS-VZY,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Thai Vietjet Air,TVJ,63881,2026
+885B5A,HS-VZZ,B38M,Boeing,737 MAX 8,Boeing 737 MAX 8,0,Thai Vietjet Air,TVJ,63884,2026
